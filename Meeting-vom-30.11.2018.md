@@ -54,6 +54,8 @@ ___
         **bearbeitet von Melvyn, Lennart**
 
     *es sollen weitere Szenarien designt werden*
+
+
      **bearbeitet von Lasse**
      
  6. Konfiguration
@@ -67,4 +69,6 @@ ___
 # Nächste Treffen
 ___
 Melvyn, Michel, Lennart: Dienstag 8 Uhr im Cafe
+
+
 Alle: Meeting am Mittwoch, 7.12. vor der Vorlesung
