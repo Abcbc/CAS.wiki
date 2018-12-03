@@ -15,24 +15,25 @@ ___
 1. Topologien
     - Vollvermascht mit Querverbindungen
     - N-Cliquen mit Querverbindungen
-	- die bekannten Skalenfreien Graphen
-	- letztere als Overlay
+    - die bekannten Skalenfreien Graphen
+    - letztere als Overlay
         **bearbeitet von Melvyn, Lennart**
 
 2. Verteilungen
-	- homogen
-	- gleichverteilt
-	- normalverteilt
-	- vorgegebene Teilmengen der Meinungen, sonst gleichverteilt
-        **bearbeitet von Melvyn, Lennart**
+    - homogen
+    - gleichverteilt
+    - normalverteilt
+    - vorgegebene Teilmengen der Meinungen, sonst gleichverteilt
+    **bearbeitet von Melvyn, Lennart**
 
 3. Metainformationen
-	- Graph erhält Wrapper
-	- Attribute: ID, Generation
-	**bearbeitet von Lasse**
+    - Graph erhält Wrapper
+    - Attribute: ID, Generation
+    **bearbeitet von Lasse**
+
 4. Abbruchkriterien
-	- Konvergenzkriterium und Zähler für maximale Iterationen werden gleichzeitig eingesetzt
-	- Konvergenzkriterium bezüglich bestimmter Größe muss definiert werden (z.B. Anzahl Cluster)
+    - Konvergenzkriterium und Zähler für maximale Iterationen werden gleichzeitig eingesetzt
+    - Konvergenzkriterium bezüglich bestimmter Größe muss definiert werden (z.B. Anzahl Cluster)
 
     **DOD:** *Abbruchkriterium kann über Bezeichner in der Config festgelegt werden*
     **bearbeitet von Michel**
@@ -63,4 +64,3 @@ ___
 ___
 Melvyn, Michel, Lennart: Dienstag 8 Uhr im Cafe
 Alle: Meeting am Mittwoch, 7.12. vor der Vorlesung
-
