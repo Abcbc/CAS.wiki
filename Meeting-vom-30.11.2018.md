@@ -39,6 +39,7 @@ ___
     - Konvergenzkriterium bezüglich bestimmter Größe muss definiert werden (z.B. Anzahl Cluster)
 
     **DOD:** *Abbruchkriterium kann über Bezeichner in der Config festgelegt werden*
+
     **bearbeitet von Michel**
 
 5. Parametersatz
