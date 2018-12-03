@@ -17,18 +17,21 @@ ___
     - N-Cliquen mit Querverbindungen
     - die bekannten Skalenfreien Graphen
     - letztere als Overlay
-        **bearbeitet von Melvyn, Lennart**
+
+    **bearbeitet von Melvyn, Lennart**
 
 2. Verteilungen
     - homogen
     - gleichverteilt
     - normalverteilt
     - vorgegebene Teilmengen der Meinungen, sonst gleichverteilt
+
     **bearbeitet von Melvyn, Lennart**
 
 3. Metainformationen
     - Graph erhält Wrapper
     - Attribute: ID, Generation
+
     **bearbeitet von Lasse**
 
 4. Abbruchkriterien
@@ -47,6 +50,7 @@ ___
     *es werden standartsetups zum Prüfen von Hypothesen eingesetzt:*
         - 2 Cluster mit gleicher Meinung sollen verschmelzen
         - 1 Cluster mit meinungsschwerpunkten soll diffundieren
+
         **bearbeitet von Melvyn, Lennart**
 
     *es sollen weitere Szenarien designt werden*
