@@ -45,7 +45,6 @@ ___
 5. Parametersatz
 
      Als Overlay werden eingesetzt:
-
         - Sterntopologie
         - Vollvermascht
         - Banabasi-Albert
@@ -55,7 +54,7 @@ ___
     - 2 Cluster mit gleicher Meinung sollen verschmelzen
     - 1 Cluster mit meinungsschwerpunkten soll diffundieren
 
-        **bearbeitet von Melvyn, Lennart**
+    **bearbeitet von Melvyn, Lennart**
 
     *es sollen weitere Szenarien designt werden*
 
