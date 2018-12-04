@@ -43,13 +43,13 @@ ___
     **bearbeitet von Michel**
 
 5. Parametersatz
-     *Als Overlay werden eingesetzt:*
+     Als Overlay werden eingesetzt:
 
         - Sterntopologie
         - Vollvermascht
         - Banabasi-Albert
     
-    *es werden standartsetups zum Prüfen von Hypothesen eingesetzt:*
+    es werden standartsetups zum Prüfen von Hypothesen eingesetzt:
         - 2 Cluster mit gleicher Meinung sollen verschmelzen
         - 1 Cluster mit meinungsschwerpunkten soll diffundieren
 
