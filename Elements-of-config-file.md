@@ -7,19 +7,14 @@
 * sim_repetitions: int.
 
 ### Rules
-* OrientationConfirmationRule. dict.
-  * fallbackProbability: float.
-* AdaptationRule: dict.
-* NewNodeRule: dict.
-  * densityThreshold: float.
-  * meanOrientationThreshold: float.
-  * opMeanThreshold: float.
-* NewEdgesRule: dict.
-  * createEdgeProbability: float.
-* RemoveEdgeRule: dict.
-  * absOrientationThreshold: float.
-* TakeoverRule: dict.
-  * removalProbability: float.
-  * minDifference: float.
+* OrientationConfirmationRule_fallbackProbability: float.
+* AdaptationRule: empty dict.
+* NewNodeRule_densityThreshold: float.
+* NewNodeRule_meanOrientationThreshold: float.
+* NewNodeRule_opMeanThreshold: float.
+* NewEdgesRule_createEdgeProbability: float.
+* RemoveEdgeRule_absOrientationThreshold: float.
+* TakeoverRule_removalProbability: float.
+* TakeoverRule_minDifference: float.
 
 ## Optional
