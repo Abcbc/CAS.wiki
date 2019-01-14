@@ -15,7 +15,7 @@
 * NewEdgesRule_createEdgeProbability: float.
 * RemoveEdgeRule_absOrientationThreshold: float.
 * TakeoverRule_removalProbability: float.
-* active_rules: array with names of the rules as returned by their getName() method
 * TakeoverRule_minDifference: float.
+* active_rules: array with names of the rules as returned by their getName() method
 
 ## Optional
