@@ -14,7 +14,6 @@
 * NewNodeRule_opMeanThreshold: float.
 * NewEdgesRule_createEdgeProbability: float.
 * RemoveEdgeRule_absOrientationThreshold: float.
-* TakeoverRule_removalProbability: float.
 * TakeoverRule_minDifference: float.
 * active_rules: array with names of the rules as returned by their getName() method
 
